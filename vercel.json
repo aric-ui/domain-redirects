@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://818shuttersandshades.com/:path*",
+      "permanent": true
+    }
+  ]
+}
